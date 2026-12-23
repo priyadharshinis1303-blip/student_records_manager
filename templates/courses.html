@@ -1,0 +1,47 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header>
+    <h1>Student Records Management</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/courses">Courses</a>
+        <a href="/add-student">Add Student</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Available Courses</h2>
+
+    <div class="course">
+        <h3>Computer Science</h3>
+        <p>Programming, algorithms and software development.</p>
+    </div>
+
+    <div class="course">
+        <h3>Information Technology</h3>
+        <p>Networking, databases and information systems.</p>
+    </div>
+
+    <div class="course">
+        <h3>Electronics</h3>
+        <p>Electronic circuits and communication systems.</p>
+    </div>
+
+    <div class="course">
+        <h3>Mechanical</h3>
+        <p>Manufacturing and mechanical engineering.</p>
+    </div>
+</main>
+</body>
+</html>
+```
