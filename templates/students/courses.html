@@ -1,0 +1,46 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Student Management</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>Student Records Management</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/courses/">Courses</a>
+        <a href="/add-student/">Add Student</a>
+        <a href="/contact/">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Available Courses</h2>
+
+    <div class="course-list">
+        <div class="course">
+            <h3>Computer Science</h3>
+            <p>Learn programming, algorithms and software development.</p>
+        </div>
+
+        <div class="course">
+            <h3>Information Technology</h3>
+            <p>Explore networking, databases and information systems.</p>
+        </div>
+
+        <div class="course">
+            <h3>Artificial Intelligence</h3>
+            <p>Explore machine learning and intelligent systems.</p>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>
